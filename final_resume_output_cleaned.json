@@ -1,0 +1,68 @@
+{
+    "document_type": "resume",
+    "sections_extracted": {
+        "career_objective": [
+            "Jam an Enthusiastic and detai:-oriented individual sexing a role in the core IT or data domain. Eager to apply my",
+            "technical and ana\u2018yz cal skills in a dynamic, high-quality environment Committed to continuous learring and",
+            "contributing to team success through precision and efficiency."
+        ],
+        "work_experience": [
+            "DATA SCIENCE INTERN",
+            "BHARAT INTERN MARCH 2024 - APRIL 2024",
+            "Ceveloped an SMS Spam Classification model using Natural .arguage Processing (NL\u00ae and machine",
+            "learning to accurately detect and label spam messages.",
+            "Bu:ltand fine-tuned a T:tan\u2018c Survival Prediction model using Logistic Regress'on, Decision Tree, and",
+            "Random Forest algorithms, achieving improved prediction accuracy through feature engineering and",
+            "model optimization.",
+            "\u00b0 Gained hands-on experience in data preprocessing, labeling. model training, and eva:uation, a\u2018ign:ng with",
+            "real-world ML workfiows.",
+            "SALESFORCE ADMIN INTERN",
+            "SMARTINTERNZ VIRTUAL INTERNSHIP APRIL 2023 - MAY 2023",
+            "e Completed a virtual internship program focused on Salesforce admin\u2018stration and CRM systems.",
+            "Gained hands-on experience in configuring, customizing, and managing Salesforce platforms.",
+            "Managed data, optimized woreows, and improved user experience through process automation and",
+            "platform features.",
+            "APPRENTICE TRAINEE",
+            "ECIL-ELECTRONICS CORPORATION OF INDIA LIMITED AUGUST 2021 - FEBRUARY 2022",
+            "Completed structured apprenticeship training at a government electronics organization.",
+            "Ceveloped a strong understanding of technica: documentator, compliance, and process-oriented",
+            "workflows."
+        ],
+        "education": [
+            "Diploma Government Institute of Electronics 2018-2022",
+            "SSC |\u00a5.D. Prasad Rao Memoria\u2019 High Schoo: 2C17-2014",
+            "Bachelor of Eng'neering] Stanley College of Engineering & Technology for Women 2622-2025"
+        ],
+        "technical_skills": [
+            "Artificial Irtell'gence Microsoft Exce:",
+            "Cata Preprocessing Microsoft Mord & PowerPoint",
+            "\u00ae Machine Learning e Salesforce CRM (Basic Administration",
+            "Natural Language Processing (NLP) Workfow Optimization",
+            "Model Eva\u2018uation & Optim\u2019zation Gata Management",
+            "\u00ae Python"
+        ],
+        "soft_skills": [
+            "Time Management",
+            "\u00ae Problem Solving",
+            "Communication (Written & Verba:",
+            "Adaptability",
+            "Quick Learner",
+            "\u00b0 Team Collaboration",
+            "e Attention to Deta:!"
+        ],
+        "projects": [
+            "REAL-TIME POSTURE DETECTION SYSTEM",
+            "e Implemented a browser-based real-time posture cetection system using PaseNes and TensorFlow js.",
+            "6&nabzed body keypaints to evaluate posture and designed a feedback loop to identify and suggest",
+            "corrections for improper pos.tions.",
+            "Gained experience in ML-based body tracing, data analysis, and interactive feedback systems.",
+            "REAL-TIME FITNESS COACHING SYSTEM",
+            "Ceveloped a real-time fitness coaching system for posture correct\u2019on ard exercise classification using",
+            "Qesnkassand Mediating.",
+            "Bulle the backend using East4PLand integrated WebSockera to deliver continuous audio-visual feedback to",
+            "users.",
+            "e Cesigned the system to arate body <expgicts, detect incorrect posture, and provide \u2018mmediate",
+            "corrective gu'dance."
+        ]
+    }
+}
